@@ -6,6 +6,8 @@ Pure-Python rasterizer, standard library only, entry.png 800x800.
 """
 import os, struct, zlib, math
 
+# Revised after viewing the render: grey cat, red mug, paw-print trail kept.
+
 W = H = 800
 px = bytearray(W * H * 3)
 
